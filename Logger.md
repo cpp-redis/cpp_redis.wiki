@@ -5,7 +5,7 @@ By default, the library logs nothing. However, it is possible to set a logger of
 # Enable Logging
 First of all, you have to enable logging by defining the appropriate CMake variable.
 
-Please refer to [this part of the wiki](https://github.com/Cylix/cpp_redis/wiki/Compilation-and-installation-options#enable-logging).
+Please refer to [this part of the wiki](https://github.com/cpp-redis/cpp_redis/wiki/Compilation-and-installation-options#enable-logging).
 
 # cpp_redis::active_logger
 `cpp_redis::active_logger` is the variable that contains the instance of the current logger.
