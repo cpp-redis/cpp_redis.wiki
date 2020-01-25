@@ -25,4 +25,4 @@ Then, you just have to include `<cpp_redis/cpp_redis>` in your source files and 
 
 # Customizing compilation and installation
 
-Please refer to [this page of the wiki](https://github.com/Cylix/cpp_redis/wiki/Compilation-and-installation-options).
+Please refer to [this page of the wiki](https://github.com/cpp-redis/cpp_redis/wiki/Compilation-and-installation-options).
